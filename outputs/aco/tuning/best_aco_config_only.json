@@ -1,0 +1,8 @@
+{
+  "num_ants": 20,
+  "alpha": 1.2,
+  "beta": 3.0,
+  "evaporation_rate": 0.1,
+  "elite_weight": 4,
+  "iterations": 150
+}

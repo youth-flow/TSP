@@ -1,0 +1,9 @@
+{
+  "mean_best_distance": 444.14891058219,
+  "std_best_distance": 16.127989292750122,
+  "min_best_distance": 414.75165304670975,
+  "max_best_distance": 462.91388771697115,
+  "mean_runtime_seconds": 1.3575551866592528,
+  "mean_best_iteration": 47.266666666666666,
+  "n_runs": 15
+}

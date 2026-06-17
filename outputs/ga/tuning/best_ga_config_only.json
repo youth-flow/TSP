@@ -1,0 +1,12 @@
+{
+  "population_size": 140,
+  "generations": 220,
+  "crossover_rate": 0.85,
+  "mutation_rate": 0.08,
+  "elitism_count": 2,
+  "selection_method": "tournament",
+  "tournament_size": 3,
+  "crossover_method": "pmx",
+  "mutation_method": "inversion",
+  "random_seed": 7
+}

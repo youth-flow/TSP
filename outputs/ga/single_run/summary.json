@@ -1,0 +1,56 @@
+{
+  "best_distance": 464.57492982149074,
+  "best_found_generation": 279,
+  "runtime_seconds": 0.5887188999913633,
+  "best_route": [
+    27,
+    20,
+    12,
+    4,
+    24,
+    29,
+    28,
+    19,
+    26,
+    13,
+    16,
+    21,
+    18,
+    11,
+    7,
+    23,
+    0,
+    5,
+    8,
+    3,
+    9,
+    17,
+    22,
+    14,
+    10,
+    2,
+    6,
+    1,
+    15,
+    25
+  ],
+  "ga_config": {
+    "population_size": 120,
+    "generations": 300,
+    "crossover_rate": 0.9,
+    "mutation_rate": 0.08,
+    "elitism_count": 2,
+    "selection_method": "tournament",
+    "tournament_size": 3,
+    "crossover_method": "ox",
+    "mutation_method": "inversion",
+    "random_seed": 7
+  },
+  "metadata": {
+    "problem": {
+      "n_cities": 30,
+      "plane_size": 100.0,
+      "city_seed": 20260403
+    }
+  }
+}

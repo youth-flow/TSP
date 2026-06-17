@@ -1,0 +1,86 @@
+{
+  "problem": {
+    "n_cities": 30,
+    "plane_size": 100.0,
+    "city_seed": 20260403
+  },
+  "base_ga_config": {
+    "population_size": 120,
+    "generations": 220,
+    "crossover_rate": 0.9,
+    "mutation_rate": 0.08,
+    "elitism_count": 2,
+    "selection_method": "tournament",
+    "tournament_size": 3,
+    "crossover_method": "ox",
+    "mutation_method": "inversion",
+    "random_seed": 7
+  },
+  "search_space": {
+    "population_size": [
+      100,
+      140
+    ],
+    "crossover_rate": [
+      0.85,
+      0.95
+    ],
+    "mutation_rate": [
+      0.04,
+      0.08
+    ],
+    "elitism_count": [
+      2
+    ],
+    "selection_method": [
+      "tournament",
+      "roulette"
+    ],
+    "tournament_size": [
+      3
+    ],
+    "crossover_method": [
+      "ox",
+      "pmx"
+    ],
+    "mutation_method": [
+      "swap",
+      "inversion"
+    ]
+  },
+  "city_seeds": [
+    20260403,
+    20260411
+  ],
+  "ga_seeds": [
+    7,
+    19
+  ],
+  "best_combo": {
+    "population_size": 140,
+    "crossover_rate": 0.85,
+    "mutation_rate": 0.08,
+    "elitism_count": 2,
+    "selection_method": "tournament",
+    "tournament_size": 3,
+    "crossover_method": "pmx",
+    "mutation_method": "inversion"
+  },
+  "best_combo_rank_info": {
+    "combo_id": 44,
+    "population_size": 140,
+    "crossover_rate": 0.85,
+    "mutation_rate": 0.08,
+    "elitism_count": 2,
+    "selection_method": "tournament",
+    "tournament_size": 3,
+    "crossover_method": "pmx",
+    "mutation_method": "inversion",
+    "mean_best_distance": 464.86454642724993,
+    "std_best_distance": 17.545950024996163,
+    "min_best_distance": 452.00045937739907,
+    "mean_best_generation": 199.5,
+    "mean_runtime_seconds": 0.4456265750050079,
+    "rank": 1
+  }
+}
